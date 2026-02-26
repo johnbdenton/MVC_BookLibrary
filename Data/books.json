@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "To Kill a Mockingbird",
+    "isbnNumber": "1245",
+    "authorId": 1,
+    "description": "A coming-of-age story set in the American South, focusing on 6-year-old Scout Finch as her lawyer father, Atticus, defends a Black man falsely accused of a crime, exploring themes of racism, justice, and empathy."
+  },
+  {
+    "id": 2,
+    "title": "1984",
+    "isbnNumber": "1300",
+    "authorId": 2,
+    "description": "A dystopian social science fiction novel about Winston Smith's struggle for individuality and forbidden love in a totalitarian state ruled by 'Big Brother' and the Thought Police."
+  },
+  {
+    "id": 3,
+    "title": "The Great Gatsby",
+    "isbnNumber": "1101",
+    "authorId": 3,
+    "description": "Set in the 1920s, this novel follows Nick Carraway as he is drawn into the lavish, mysterious world of his wealthy neighbor, Jay Gatsby, who is obsessed with reuniting with his former love, Daisy Buchanan."
+  },
+  {
+    "id": 4,
+    "title": "Pride and Prejudice",
+    "isbnNumber": "1401",
+    "authorId": 4,
+    "description": "A romantic comedy of manners from 1813 that follows Elizabeth Bennet, one of five sisters, as she navigates social standing, education, and marriage, overcoming her own prejudices to find love."
+  },
+  {
+    "id": 5,
+    "title": "The Alchemist",
+    "isbnNumber": "1350",
+    "authorId": 5,
+    "description": "A quest adventure novel about a young Andalusian shepherd named Santiago, who travels to the Egyptian pyramids to find treasure, learning lessons about magic, wisdom, and following one's dreams."
+  },
+  {
+    "id": 6,
+    "title": "The Catcher in the Rye",
+    "isbnNumber": "1500",
+    "authorId": 6,
+    "description": "A 1950s classic narrated by 16-year-old Holden Caulfield, who recounts his experiences in New York City after being expelled from school, focusing on themes of teenage angst, alienation, and the 'phoniness' of the adult world."
+  },
+  {
+    "id": 7,
+    "title": "Lord of the Rings Trilogy",
+    "isbnNumber": "1220",
+    "authorId": 7,
+    "description": "An epic fantasy novel set in Middle-earth, following Frodo Baggins, a hobbit forced to leave his home to undertake a dangerous quest to destroy a powerful, evil ring."
+  },
+  {
+    "id": 8,
+    "title": "Crime and Punishment",
+    "isbnNumber": "1325",
+    "authorId": 8,
+    "description": "A psychological thriller that follows Raskolnikov, a desperate former student in St. Petersburg who commits a murder, dealing with the subsequent mental and philosophical anguish."
+  },
+  {
+    "id": 9,
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "isbnNumber": "1255",
+    "authorId": 9,
+    "description": "The first book in the massively popular series about a young wizard, Harry Potter, who discovers his magical heritage and battles the dark wizard who murdered his parents."
+  },
+  {
+    "id": 10,
+    "title": "The Diary of a Young Girl",
+    "isbnNumber": "1455",
+    "authorId": 10,
+    "description": "A true harrowing account of a 13-year-old Jewish girl living in hiding with her family in Amsterdam during the Nazi regime."
+  }
+]

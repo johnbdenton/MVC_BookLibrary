@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome To My Libary</h1>
+    <p>Here is my list of books!</p>
+    <ul>
+        @foreach (var book in Model)
+        {
+            <li>@book.Title</li>
+        }
+    </ul>
+</div>
